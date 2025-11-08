@@ -1,0 +1,6 @@
+padrao\order\Demo.class
+padrao\strategies\CreditCard.class
+padrao\order\Order.class
+padrao\strategies\PayStrategy.class
+padrao\strategies\PayByCreditCard.class
+padrao\strategies\PayByPayPal.class
